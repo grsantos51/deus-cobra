@@ -187,6 +187,19 @@ button[disabled]{opacity:.6;cursor:wait}
 .soc svg{width:20px;height:20px;flex:none;fill:currentColor}
 footer .social{justify-content:center;margin:16px 0}
 @media(max-width:860px){.agrid{grid-template-columns:minmax(0,1fr)}.aimg{max-width:420px}}
+.partner{position:relative;display:grid;gap:6px;margin:6px 0 24px;padding:20px 22px;border-radius:8px;text-decoration:none;color:var(--ink);overflow:hidden;
+  background:linear-gradient(120deg,rgba(211,22,28,.22),rgba(212,170,90,.14) 60%,rgba(7,19,18,.4));box-shadow:0 0 0 1.5px #d4aa5a,0 18px 40px rgba(0,0,0,.45);transition:transform .25s,box-shadow .25s}
+.partner::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,230,170,.18) 50%,transparent 70%);transform:translateX(-100%);animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(-100%)}85%,100%{transform:translateX(100%)}}
+.partner:hover{transform:translateY(-3px);box-shadow:0 0 0 2px #f0c86e,0 24px 50px rgba(0,0,0,.55)}
+.pbadge{justify-self:start;font:700 13px/1 "Barlow Condensed",sans-serif;letter-spacing:.06em;color:#1a1206;background:#d4aa5a;padding:6px 10px;border-radius:999px}
+.pname{font:900 clamp(30px,3.4vw,40px)/1 Cinzel,serif;color:var(--stone)}
+.pname em{font-style:normal;color:var(--blood2)}
+.pdesc{font-size:16px;color:#d6ddd8}
+.pgo{font:700 18px "Barlow Condensed",sans-serif;color:#f0c86e}
+.fpartner{display:inline-flex;align-items:center;gap:10px;margin:10px auto 6px;padding:10px 18px;border-radius:999px;box-shadow:0 0 0 1.5px #d4aa5a;text-decoration:none;color:var(--stone);font:600 16px "Source Sans 3",sans-serif}
+.fpartner b{font:900 18px Cinzel,serif}.fpartner b em{font-style:normal;color:var(--blood2)}
+.fpartner:hover{background:rgba(212,170,90,.12)}
 footer{padding:44px max(5vw,16px);border-top:1px solid var(--line);text-align:center;color:var(--mute);font-size:15px}
 footer .logo{font-size:26px;display:inline-block;margin-bottom:12px}
 
@@ -323,8 +336,13 @@ footer .logo{font-size:26px;display:inline-block;margin-bottom:12px}
       <ul class="team">
         <li><b>Alisson Silva</b><span>Assistente de artes visuais</span></li>
         <li><b>Lukas</b><span>Diretor de divulgação</span></li>
-        <li><b>GilFilmes</b><span>Apoio, divulgação e parceria · <a href="https://gilfilmes.com.br" target="_blank" rel="noopener" style="color:var(--stone)">gilfilmes.com.br</a></span></li>
       </ul>
+      <a class="partner" href="https://gilfilmes.com.br" target="_blank" rel="noopener">
+        <span class="pbadge">Parceiro oficial</span>
+        <span class="pname">Gil<em>Filmes</em></span>
+        <span class="pdesc">Apoio, divulgação e parceria dos projetos de Jaziel José Vieira</span>
+        <span class="pgo">Visitar gilfilmes.com.br <span aria-hidden="true">→</span></span>
+      </a>
       <div class="social">
         <a class="soc" target="_blank" rel="noopener" href="https://www.tiktok.com/@escritoreroteiristajaziel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.3v13.4a2.9 2.9 0 1 1-2.1-2.8V9.2a6.3 6.3 0 1 0 5.4 6.2V8.6a7.9 7.9 0 0 0 4.4 1.4V6.7a4.5 4.5 0 0 1-4.4-4.7z"/></svg> @escritoreroteiristajaziel</a>
         <a class="soc" target="_blank" rel="noopener" href="https://www.instagram.com/jazieljoseescritor/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.3 2.2 2.2 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.6 2.2 5.7 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.1 5.7-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.6-2.2-5.7-5.8-5.8C15 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1 2.6.1 3.9 1.4 4 4 .1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.6-1.4 3.9-4 4-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.6-.1-3.9-1.4-4-4-.1-1-.1-1.3-.1-4s0-3 .1-4c.1-2.6 1.4-3.9 4-4 1-.1 1.3-.1 4-.1z"/></svg> @jazieljoseescritor</a>
@@ -406,7 +424,7 @@ footer .logo{font-size:26px;display:inline-block;margin-bottom:12px}
     <a class="soc" target="_blank" rel="noopener" href="https://www.facebook.com/search/top?q=Jaziel%20Jos%C3%A9%20Vieira"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg> Jaziel José Vieira</a>
   </div>
   <p style="margin:0 auto">Projeto oficial cinematográfico em desenvolvimento · Autor e roteirista Jaziel José Vieira</p>
-  <p style="margin:8px auto 0">Apoio, divulgação e parceria: <a href="https://gilfilmes.com.br" target="_blank" rel="noopener">GilFilmes</a></p>
+  <p style="margin:8px auto 0"><a class="fpartner" href="https://gilfilmes.com.br" target="_blank" rel="noopener">Apoio, divulgação e parceria: <b>Gil<em>Filmes</em></b></a></p>
   <p style="margin:8px auto 0">© 2026 O Deus Cobra. Todos os direitos reservados.</p>
 </footer>
 
