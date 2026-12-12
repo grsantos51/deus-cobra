@@ -182,13 +182,13 @@ footer b{color:var(--stone)} footer em{font-style:normal;color:var(--gold)}
   const LINK='https://deus-cobra.vercel.app/assinar';
   const TXT='Eu assinei! Queremos O Deus Cobra nas telas do cinema! 🐍 Assine você também:';
   const fmt=n=>n.toLocaleString('pt-BR');
-  function meta(n){const m=[100,500,1000,5000,10000,50000,100000,500000,1000000];for(const x of m)if(n<x)return x;return n*2}
+  function meta(n){const m=[5000,10000,50000,100000,500000,1000000];for(const x of m)if(n<x)return x;return n*2}
   function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
   function mostrar(d){
     const n=d.total||0,m=meta(n);
     $('num').textContent=fmt(n);
     $('bar').style.width=Math.max(2,Math.min(100,n/m*100))+'%';
-    $('meta').textContent='Próxima meta: '+fmt(m)+' assinaturas';
+    $('meta').textContent='Meta: '+fmt(m)+' assinaturas';
     const L=d.recentes||[];
     $('lista').innerHTML=L.length?L.map(a=>'<li><b>'+esc(a.nome)+'</b><span>'+esc(a.cidade)+' – '+esc(a.uf==='EX'?'Exterior':a.uf)+'</span></li>').join(''):'<li><span>Seja a primeira pessoa a assinar!</span></li>';
   }
