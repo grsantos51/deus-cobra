@@ -1,5 +1,6 @@
 {
   "rewrites": [
-    { "source": "/", "destination": "/O-Deus-Cobra.html" }
+    { "source": "/", "destination": "/O-Deus-Cobra.html" },
+    { "source": "/assinar", "destination": "/assinar.html" }
   ]
 }

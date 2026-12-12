@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abaixo-assinado — Queremos O Deus Cobra nas telas do cinema!</title>
+<meta name="description" content="Assine o abaixo-assinado e ajude O Deus Cobra, de Jaziel José Vieira, a chegar às telas do cinema.">
+<meta property="og:title" content="Queremos O Deus Cobra nas telas do cinema!">
+<meta property="og:description" content="Campanha Nacional de Assinaturas. Assine e compartilhe!">
+<meta property="og:image" content="https://deus-cobra.vercel.app/img/cartaz-abaixo-assinado.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#071312">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#071312;--bg2:#0c1f1d;--bg3:#11302b;--stone:#e6d5ae;--stone2:#b8a477;--ink:#eef0e8;--mute:#a9b8b2;
+  --blood:#d3161c;--blood2:#ff3b3b;--gold:#ffd21f;--line:rgba(230,213,174,.16)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+a{color:inherit}
+img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:3px solid var(--blood2);outline-offset:3px}
+.nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px);
+  background:rgba(7,19,18,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font:900 20px/1 Cinzel,serif;color:var(--stone);text-decoration:none;white-space:nowrap}
+.logo b{color:var(--blood);margin-left:6px}
+.nav .back{margin-left:auto;font:600 17px/1 "Barlow Condensed",sans-serif;color:var(--mute);text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:4px;border:0;cursor:pointer;
+  font:700 20px/1 "Barlow Condensed",sans-serif;letter-spacing:.03em;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn.red{background:linear-gradient(180deg,#e5221f,#a40d12);color:#fff;box-shadow:0 8px 30px rgba(211,22,28,.45),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn.red:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--stone);box-shadow:inset 0 0 0 2px var(--stone2)}
+.btn[disabled]{opacity:.6;cursor:wait}
+
+.hero{padding:clamp(28px,5vw,64px) max(5vw,16px);background:radial-gradient(ellipse 70% 60% at 70% 20%,rgba(40,110,105,.45),transparent 70%),linear-gradient(180deg,#0a1c1b,var(--bg))}
+.grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.poster{border-radius:6px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px var(--line)}
+.kick{font:700 15px/1 "Barlow Condensed",sans-serif;letter-spacing:.08em;color:var(--blood2);margin:0 0 12px;text-transform:uppercase}
+h1{font:900 clamp(30px,4.4vw,50px)/1.05 Cinzel,serif;margin:0 0 16px;color:var(--stone);text-wrap:balance}
+h1 em{font-style:normal;color:var(--blood2)}
+.count{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin:0 0 22px}
+.count .num{font:900 clamp(40px,6vw,58px)/1 Cinzel,serif;color:var(--gold)}
+.count .lbl{font:600 18px/1.2 "Barlow Condensed",sans-serif;color:var(--stone)}
+.bar{height:12px;border-radius:99px;background:#0a1615;overflow:hidden;margin:12px 0 6px;box-shadow:inset 0 0 0 1px var(--line)}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#a40d12,#ff3b3b);transition:width 1.2s ease}
+.count small{color:var(--mute)}
+
+form{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:22px 20px}
+form h2{font:700 24px/1.2 Cinzel,serif;color:var(--stone);margin:0 0 14px}
+label{display:block;font:600 16px/1.3 "Barlow Condensed",sans-serif;letter-spacing:.03em;color:var(--stone);margin:0 0 6px}
+input[type=text],input[type=email],select{width:100%;min-height:50px;padding:10px 14px;border-radius:4px;border:1px solid rgba(230,213,174,.3);
+  background:#071312;color:var(--ink);font:400 18px/1.3 "Source Sans 3",sans-serif;margin:0 0 14px}
+input:focus,select:focus{border-color:var(--blood2);outline:none}
+.row{display:grid;grid-template-columns:1fr 110px;gap:12px}
+.chk{display:flex;gap:10px;align-items:flex-start;font:400 15px/1.45 "Source Sans 3",sans-serif;color:#d6ddd8;margin:4px 0 18px}
+.chk input{width:22px;height:22px;flex:none;margin:1px 0 0;accent-color:var(--blood)}
+.isca{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+form .btn{width:100%}
+.msg{margin:12px 0 0;font-weight:600;min-height:1.5em}
+.msg.err{color:#ff8b8b}
+.priv{font-size:14px;color:var(--mute);margin:12px 0 0}
+
+.done{display:none;background:var(--bg2);border:1px solid rgba(255,210,31,.4);border-radius:8px;padding:24px 20px;text-align:center}
+.done h2{font:900 28px/1.15 Cinzel,serif;color:var(--gold);margin:0 0 8px}
+.share{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 0}
+.share a,.share button{min-height:48px;font-size:18px;padding:0 12px}
+.wa{background:#1fa855;color:#fff}
+.fb{background:#1b66d6;color:#fff}
+.x{background:#000;color:#fff;box-shadow:inset 0 0 0 1px #444}
+
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}
+.wrap{max-width:860px;margin:0 auto}
+.texto{background:linear-gradient(180deg,rgba(230,213,174,.06),transparent);border:1px solid var(--line);border-left:4px solid var(--blood);border-radius:6px;padding:clamp(20px,4vw,40px)}
+.texto h2{font:900 clamp(24px,3.4vw,34px)/1.1 Cinzel,serif;color:var(--stone);margin:0 0 6px}
+.texto .sub{font:700 20px/1.2 "Barlow Condensed",sans-serif;color:var(--blood2);margin:0 0 18px;letter-spacing:.03em}
+.texto p{margin:0 0 14px}
+.texto .ass{font:700 20px/1.3 "Barlow Condensed",sans-serif;color:var(--gold);letter-spacing:.03em}
+.lista{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.lista li{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:10px 14px;font-size:15px}
+.lista b{color:var(--stone);display:block;font-size:17px}
+.lista span{color:var(--mute)}
+h3{font:700 24px/1.2 Cinzel,serif;color:var(--stone);margin:0 0 16px}
+footer{border-top:1px solid var(--line);padding:32px max(5vw,16px);text-align:center;color:var(--mute);font-size:15px}
+footer b{color:var(--stone)} footer em{font-style:normal;color:var(--gold)}
+@media (max-width:820px){.grid{grid-template-columns:1fr}.poster{max-width:300px;margin:0 auto}}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Principal">
+  <a class="logo" href="/">O DEUS<b>COBRA</b></a>
+  <a class="back" href="/">← Voltar ao site</a>
+</nav>
+
+<header class="hero">
+  <div class="grid">
+    <figure class="poster" style="margin:0">
+      <img src="/img/cartaz-abaixo-assinado.jpg" width="900" height="1080" alt="Cartaz da campanha: O Brasil quer ver O Deus Cobra no cinema!">
+    </figure>
+    <div>
+      <p class="kick">Campanha Nacional de Assinaturas</p>
+      <h1>Queremos O Deus Cobra nas telas do <em>cinema!</em></h1>
+
+      <div class="count" aria-live="polite">
+        <div class="num" id="num">—</div>
+        <div class="lbl">pessoas já assinaram</div>
+        <div class="bar"><i id="bar"></i></div>
+        <small id="meta">Carregando…</small>
+      </div>
+
+      <form id="f" novalidate>
+        <h2>Assine agora</h2>
+        <label for="nome">Nome e sobrenome</label>
+        <input id="nome" name="nome" type="text" autocomplete="name" required maxlength="80">
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="120">
+        <div class="row">
+          <div><label for="cidade">Cidade</label><input id="cidade" name="cidade" type="text" autocomplete="address-level2" required maxlength="60"></div>
+          <div><label for="uf">Estado</label>
+            <select id="uf" name="uf" required>
+              <option value="">UF</option>
+              <option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option>
+              <option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option>
+              <option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option>
+              <option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option>
+              <option value="EX">Exterior</option>
+            </select></div>
+        </div>
+        <div class="isca" aria-hidden="true"><label for="site">Deixe em branco</label><input id="site" name="site" type="text" tabindex="-1" autocomplete="off"></div>
+        <label class="chk"><input id="concordo" type="checkbox" required> <span>Apoio a realização do filme <b>O Deus Cobra</b> e quero que meu nome conste neste abaixo-assinado.</span></label>
+        <button class="btn red" id="enviar" type="submit">ASSINAR AGORA</button>
+        <p class="msg" id="msg" role="status"></p>
+        <p class="priv">Na lista pública aparecem só o seu primeiro nome, a inicial do sobrenome e a sua cidade. O e-mail não é divulgado: ele serve apenas para evitar assinaturas repetidas.</p>
+      </form>
+
+      <div class="done" id="done" tabindex="-1">
+        <h2 id="doneT">Obrigado por assinar!</h2>
+        <p id="doneP" style="margin:0 auto">Agora ajude a campanha a crescer: compartilhe com seus amigos.</p>
+        <div class="share">
+          <a class="btn wa" id="sWa" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn fb" id="sFb" target="_blank" rel="noopener">Facebook</a>
+          <a class="btn x" id="sX" target="_blank" rel="noopener">X / Twitter</a>
+          <button class="btn ghost" id="sCopy" type="button">Copiar link</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap texto">
+    <h2>Abaixo-assinado público</h2>
+    <p class="sub">QUEREMOS O DEUS COBRA NAS TELAS DO CINEMA!</p>
+    <p>Nós, abaixo-assinados, manifestamos nosso apoio à realização do longa-metragem <b>O DEUS COBRA</b>, projeto cinematográfico de terror, suspense e aventura sobrenatural criado pelo escritor e roteirista brasileiro <b>Jaziel José Vieira</b>.</p>
+    <p>Ambientada na Floresta Amazônica, a história apresenta uma narrativa de ambição, mistério, transformação e sobrevivência, trazendo uma entidade aterrorizante capaz de controlar serpentes e uma criatura colossal chamada <b>Nerina</b>.</p>
+    <p>Acreditamos que histórias originais merecem a oportunidade de chegar ao público e conquistar seu espaço no cinema nacional e internacional.</p>
+    <p>Por meio deste abaixo-assinado, pedimos às produtoras cinematográficas, aos investidores e aos profissionais do audiovisual que conheçam <b>O DEUS COBRA</b> e considerem a possibilidade de desenvolver, produzir e levar essa história às telas do cinema.</p>
+    <p>Nossa assinatura representa nosso apoio à realização deste projeto. Queremos que O DEUS COBRA tenha a oportunidade de se transformar em um grande filme.</p>
+    <p class="ass">ASSINE, COMPARTILHE E FAÇA PARTE DESTA CAMPANHA!</p>
+    <p style="margin:0;color:var(--blood2);font:700 22px/1.2 Cinzel,serif">Morra por sua ambição.</p>
+    <p style="margin:14px 0 0;color:var(--mute)">Criador e roteirista: Jaziel José Vieira · Projeto cinematográfico oficial em desenvolvimento</p>
+    <p style="margin:18px 0 0"><a class="btn red" href="#f">ASSINAR AGORA</a></p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h3>Últimas assinaturas</h3>
+    <ul class="lista" id="lista"><li><span>Carregando…</span></li></ul>
+  </div>
+</section>
+
+<footer>
+  <p style="margin:0">Projeto oficial cinematográfico em desenvolvimento · Autor e roteirista <b>Jaziel José Vieira</b></p>
+  <p style="margin:8px 0 0"><a href="https://gilfilmes.com.br" target="_blank" rel="noopener" style="text-decoration:none">Apoio e apresentação: <b>Gil<em>Filmes</em></b></a></p>
+</footer>
+
+<script>
+(function(){
+  const $=id=>document.getElementById(id);
+  const LINK='https://deus-cobra.vercel.app/assinar';
+  const TXT='Eu assinei! Queremos O Deus Cobra nas telas do cinema! 🐍 Assine você também:';
+  const fmt=n=>n.toLocaleString('pt-BR');
+  function meta(n){const m=[100,500,1000,5000,10000,50000,100000,500000,1000000];for(const x of m)if(n<x)return x;return n*2}
+  function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+  function mostrar(d){
+    const n=d.total||0,m=meta(n);
+    $('num').textContent=fmt(n);
+    $('bar').style.width=Math.max(2,Math.min(100,n/m*100))+'%';
+    $('meta').textContent='Próxima meta: '+fmt(m)+' assinaturas';
+    const L=d.recentes||[];
+    $('lista').innerHTML=L.length?L.map(a=>'<li><b>'+esc(a.nome)+'</b><span>'+esc(a.cidade)+' – '+esc(a.uf==='EX'?'Exterior':a.uf)+'</span></li>').join(''):'<li><span>Seja a primeira pessoa a assinar!</span></li>';
+  }
+  function carregar(){
+    fetch('/api/assinar').then(r=>r.json().then(d=>({ok:r.ok,d}))).then(({ok,d})=>{
+      if(ok)mostrar(d);else{$('num').textContent='0';$('meta').textContent=d.erro||'';$('lista').innerHTML='<li><span>Seja a primeira pessoa a assinar!</span></li>'}
+    }).catch(()=>{$('meta').textContent='Não foi possível carregar o contador.'});
+  }
+  carregar();
+
+  const enc=encodeURIComponent;
+  $('sWa').href='https://wa.me/?text='+enc(TXT+' '+LINK);
+  $('sFb').href='https://www.facebook.com/sharer/sharer.php?u='+enc(LINK);
+  $('sX').href='https://twitter.com/intent/tweet?text='+enc(TXT)+'&url='+enc(LINK);
+  $('sCopy').onclick=()=>{
+    (navigator.clipboard?navigator.clipboard.writeText(LINK):Promise.reject()).then(()=>{$('sCopy').textContent='Link copiado!'}).catch(()=>{prompt('Copie o link:',LINK)});
+  };
+
+  $('f').addEventListener('submit',async e=>{
+    e.preventDefault();
+    const msg=$('msg');msg.className='msg';msg.textContent='';
+    const body={nome:$('nome').value,email:$('email').value,cidade:$('cidade').value,uf:$('uf').value,concordo:$('concordo').checked,site:$('site').value};
+    if(body.nome.trim().split(/\s+/).length<2){msg.className='msg err';msg.textContent='Escreva seu nome e sobrenome.';$('nome').focus();return}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(body.email.trim())){msg.className='msg err';msg.textContent='Confira o seu e-mail.';$('email').focus();return}
+    if(body.cidade.trim().length<2){msg.className='msg err';msg.textContent='Escreva a sua cidade.';$('cidade').focus();return}
+    if(!body.uf){msg.className='msg err';msg.textContent='Escolha o seu estado.';$('uf').focus();return}
+    if(!body.concordo){msg.className='msg err';msg.textContent='Marque a caixa de apoio para assinar.';return}
+    const b=$('enviar');b.disabled=true;b.textContent='ENVIANDO…';
+    try{
+      const r=await fetch('/api/assinar',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+      const d=await r.json();
+      if(!r.ok)throw new Error(d.erro||'Erro ao assinar.');
+      mostrar(d);
+      if(d.jaAssinou){$('doneT').textContent='Você já assinou!';$('doneP').textContent='Este e-mail já está na lista. Que tal compartilhar com mais gente?'}
+      $('f').style.display='none';$('done').style.display='block';$('done').focus();
+    }catch(err){msg.className='msg err';msg.textContent=err.message}
+    finally{b.disabled=false;b.textContent='ASSINAR AGORA'}
+  });
+})();
+</script>
+</body>
+</html>
